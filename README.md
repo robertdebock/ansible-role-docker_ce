@@ -98,7 +98,7 @@ This role has been tested on these [container images](https://hub.docker.com/u/r
 |container|tags|
 |---------|----|
 |[Debian](https://hub.docker.com/r/robertdebock/debian)|all|
-|[EL](https://hub.docker.com/r/robertdebock/enterpriselinux)|9|
+|[EL](https://hub.docker.com/r/robertdebock/enterpriselinux)|all|
 |[Ubuntu](https://hub.docker.com/r/robertdebock/ubuntu)|jammy|
 
 The minimum version of Ansible (ansible-core) required is 2.20, tests are done with the latest release of ansible-core.
