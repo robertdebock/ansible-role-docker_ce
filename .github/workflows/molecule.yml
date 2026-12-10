@@ -35,15 +35,15 @@ jobs:
       matrix:
         distro:
           - image: "debian"
-            tag: "latest"
+            tag: "13"
           - image: "debian"
-            tag: "bookworm"
+            tag: "12"
           - image: "enterpriselinux"
             tag: "10"
           - image: "enterpriselinux"
             tag: "9"
           - image: "ubuntu"
-            tag: "jammy"
+            tag: "22.04"
     steps:
       - name: checkout
         uses: actions/checkout@v5

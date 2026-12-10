@@ -23,15 +23,15 @@ molecule:
   parallel:
     matrix:
       - image: "debian"
-        tag: "latest"
+        tag: "13"
       - image: "debian"
-        tag: "bookworm"
+        tag: "12"
       - image: "enterpriselinux"
         tag: "10"
       - image: "enterpriselinux"
         tag: "9"
       - image: "ubuntu"
-        tag: "jammy"
+        tag: "22.04"
 
 galaxy:
   image: python:3.13
