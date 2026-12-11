@@ -32,6 +32,8 @@ molecule:
         tag: "9"
       - image: "ubuntu"
         tag: "22.04"
+      - image: "ubuntu"
+        tag: "26.04"
 
 galaxy:
   image: python:3.13
